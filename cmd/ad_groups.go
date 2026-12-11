@@ -210,7 +210,7 @@ func runAdGroupsStats(cmd *cobra.Command, args []string) error {
   metrics.cost_micros,
   metrics.ctr,
   metrics.conversions,
-  metrics.conversion_rate,
+  metrics.conversions_from_interactions_rate,
   metrics.average_cpc
 FROM ad_group
 WHERE ad_group.id = %s
